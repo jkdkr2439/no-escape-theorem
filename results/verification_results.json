@@ -1,0 +1,51 @@
+{
+  "group_a_steady_state": [
+    {"id": "A1", "lambda": 0.05, "dt_mean": 5, "d_mean": 0.3, "T_max": 1000, "theory_D_inf": 1.200, "sim_mean_D": 1.209, "sim_std_D": 0.428, "rel_error_pct": 0.7},
+    {"id": "A2", "lambda": 0.1, "dt_mean": 2, "d_mean": 0.3, "T_max": 500, "theory_D_inf": 1.500, "sim_mean_D": 1.548, "sim_std_D": 0.516, "rel_error_pct": 3.2},
+    {"id": "A3", "lambda": 0.1, "dt_mean": 3, "d_mean": 0.3, "T_max": 500, "theory_D_inf": 1.000, "sim_mean_D": 1.016, "sim_std_D": 0.443, "rel_error_pct": 1.6},
+    {"id": "A4", "lambda": 0.2, "dt_mean": 2, "d_mean": 0.3, "T_max": 300, "theory_D_inf": 0.750, "sim_mean_D": 0.753, "sim_std_D": 0.334, "rel_error_pct": 0.3},
+    {"id": "A5", "lambda": 0.5, "dt_mean": 5, "d_mean": 0.3, "T_max": 100, "theory_D_inf": 0.120, "sim_mean_D": 0.116, "sim_std_D": 0.135, "rel_error_pct": 3.1}
+  ],
+  "group_b_no_escape": [
+    {"id": "B1", "lambda": 0.05, "T_max": 100, "theta": 2.0, "crossed_fraction": 1.000, "mean_crossing_time": 21.66},
+    {"id": "B2", "lambda": 0.05, "T_max": 500, "theta": 2.0, "crossed_fraction": 1.000, "mean_crossing_time": 21.86},
+    {"id": "B3", "lambda": 0.05, "T_max": 2000, "theta": 2.0, "crossed_fraction": 1.000, "mean_crossing_time": 22.49},
+    {"id": "B4", "lambda": 0.05, "T_max": 5000, "theta": 2.0, "crossed_fraction": 1.000, "mean_crossing_time": 24.72},
+    {"id": "B5", "lambda": 0.1, "T_max": 100, "theta": 2.0, "crossed_fraction": 0.900, "mean_crossing_time": 38.43},
+    {"id": "B6", "lambda": 0.1, "T_max": 500, "theta": 2.0, "crossed_fraction": 1.000, "mean_crossing_time": 51.9},
+    {"id": "B7", "lambda": 0.1, "T_max": 2000, "theta": 2.0, "crossed_fraction": 1.000, "mean_crossing_time": 48.15},
+    {"id": "B8", "lambda": 0.1, "T_max": 5000, "theta": 2.0, "crossed_fraction": 1.000, "mean_crossing_time": 56.03},
+    {"id": "B9", "lambda": 0.2, "T_max": 500, "theta": 2.0, "crossed_fraction": 0.520, "mean_crossing_time": 236.04},
+    {"id": "B10", "lambda": 0.2, "T_max": 2000, "theta": 2.0, "crossed_fraction": 0.933, "mean_crossing_time": 526.39},
+    {"id": "B11", "lambda": 0.2, "T_max": 5000, "theta": 2.0, "crossed_fraction": 0.973, "mean_crossing_time": 1128.60},
+    {"id": "B12", "lambda": 0.2, "T_max": 10000, "theta": 2.0, "crossed_fraction": 0.993, "mean_crossing_time": 2233.37},
+    {"id": "B13", "lambda": 0.5, "T_max": 1000, "theta": 2.0, "crossed_fraction": 0.000, "mean_crossing_time": null},
+    {"id": "B14", "lambda": 0.5, "T_max": 5000, "theta": 2.0, "crossed_fraction": 0.000, "mean_crossing_time": null},
+    {"id": "B15", "lambda": 0.5, "T_max": 10000, "theta": 2.0, "crossed_fraction": 0.020, "mean_crossing_time": 5557.78},
+    {"id": "B16", "lambda": 0.5, "T_max": 20000, "theta": 2.0, "crossed_fraction": 0.000, "mean_crossing_time": null}
+  ],
+  "group_c_source_decay": [
+    {"id": "C1", "source_decay": 0.0, "crossed_fraction": 1.000, "mean_final_D": 1.553},
+    {"id": "C2", "source_decay": 0.001, "crossed_fraction": 0.970, "mean_final_D": 0.0106},
+    {"id": "C3", "source_decay": 0.005, "crossed_fraction": 0.400, "mean_final_D": 2.27e-11},
+    {"id": "C4", "source_decay": 0.01, "crossed_fraction": 0.183, "mean_final_D": 3.32e-22},
+    {"id": "C5", "source_decay": 0.02, "crossed_fraction": 0.067, "mean_final_D": 7.19e-44},
+    {"id": "C6", "source_decay": 0.05, "crossed_fraction": 0.010, "mean_final_D": 8.19e-109},
+    {"id": "C7", "source_decay": 0.1, "crossed_fraction": 0.000, "mean_final_D": 5.34e-215}
+  ],
+  "group_d_repair_threshold": [
+    {"id": "D1", "gamma_R_over_rate": 0.00, "gamma_R": 0.0000, "crossed_fraction": 1.000, "mean_final_D": 1.481},
+    {"id": "D2", "gamma_R_over_rate": 0.33, "gamma_R": 0.0495, "crossed_fraction": 1.000, "mean_final_D": 0.986},
+    {"id": "D3", "gamma_R_over_rate": 0.67, "gamma_R": 0.1005, "crossed_fraction": 1.000, "mean_final_D": 0.476},
+    {"id": "D4", "gamma_R_over_rate": 0.80, "gamma_R": 0.1200, "crossed_fraction": 0.950, "mean_final_D": 0.281},
+    {"id": "D5", "gamma_R_over_rate": 0.93, "gamma_R": 0.1395, "crossed_fraction": 0.740, "mean_final_D": 0.086},
+    {"id": "D6", "gamma_R_over_rate": 1.00, "gamma_R": 0.1500, "crossed_fraction": 0.573, "mean_final_D": -0.019},
+    {"id": "D7", "gamma_R_over_rate": 1.07, "gamma_R": 0.1605, "crossed_fraction": 0.390, "mean_final_D": -0.124},
+    {"id": "D8", "gamma_R_over_rate": 1.20, "gamma_R": 0.1800, "crossed_fraction": 0.157, "mean_final_D": -0.319},
+    {"id": "D9", "gamma_R_over_rate": 1.33, "gamma_R": 0.1995, "crossed_fraction": 0.083, "mean_final_D": -0.514}
+  ],
+  "metadata": {
+    "seed": 2024,
+    "note": "D10 (gamma_R/rate=2.0) did not complete within compute budget. All other results are raw simulation output."
+  }
+}
